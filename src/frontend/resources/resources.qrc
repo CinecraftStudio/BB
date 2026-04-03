@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/logo.png</file>
+        <file>icons/shot.svg</file>
+        <file>icons/bid.svg</file>
+        <file>icons/heatmap.svg</file>
+        <file>fonts/SpaceGrotesk-Regular.ttf</file>
+        <file>fonts/SpaceGrotesk-Bold.ttf</file>
+        <file>fonts/JetBrainsMono-Regular.ttf</file>
+        <file>styles/dark_theme.qss</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=BLACKBOY Studio OS
+Comment=VFX Pipeline + Financial Intelligence System
+Exec=BBStudioOS
+Icon=bbstudioos
+Categories=Graphics;Video;AudioVideo;
+StartupWMClass=BBStudioOS

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="qt_sources">
+        <item>https://download.qt.io/ministro/android/qt5/qt-5-15</item>
+    </array>
+    <array name="bundled_libs">
+        <item>BBStudioOS</item>
+    </array>
+    <array name="qt_libs">
+        <item>Qt6Core</item>
+        <item>Qt6Gui</item>
+        <item>Qt6Widgets</item>
+        <item>Qt6Network</item>
+        <item>Qt6WebSockets</item>
+        <item>Qt6Sql</item>
+        <item>Qt6Multimedia</item>
+        <item>Qt6Charts</item>
+    </array>
+</resources>
